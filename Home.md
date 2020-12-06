@@ -100,5 +100,6 @@ Follow the screenshots under OKTA Admin --> Applications
 
 ![Create New App](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/CreateApp-1.PNG)
 
+***
 
-
+![Select Web and SAML2.0](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/CreateApp-2.PNG)
