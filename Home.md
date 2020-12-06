@@ -10,7 +10,10 @@ Please note that you have satisfied below points before proceeding.
 * I have open firewall where communications between xCP App server and OKTA app is open
 * I have DNS for xCP Application (Optioinally, Windows hosts file can be used for this purpose)
 
-## Enable SSL on xCP App Server
-I'm assuming that your xCP App Server is running on Windows to make it easy for Windows lovers. If not, you can still use this guide either as is by cloning your xCP App instance on Windows or refactor the path etc. per Linux system. 
+## 1. Enable SSL on xCP App Server
+I'm assuming that your xCP App Server is running on Windows to make it easy for Windows lovers. If not, you can still use this guide either as is by cloning your xCP App instance on Windows or re-factor the path etc. per Linux system. 
 
-TBC
+**Assumptions**
+
+
+### 1.a Get 
