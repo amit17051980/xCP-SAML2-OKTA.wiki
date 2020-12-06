@@ -98,7 +98,7 @@ URL : [https://xcpapp:8443/{xCP-App-Name}](https://xcpapp:8443/sample)
 
 Follow the screenshots under OKTA Admin --> Applications
 
-
+![Create New App](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/CreateApp-1.PNG)
 
 
 
