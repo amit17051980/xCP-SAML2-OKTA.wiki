@@ -100,6 +100,15 @@ Follow the screenshots under OKTA Admin --> Applications
 
 ![Create New App](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/CreateApp-1.PNG)
 
-***
-
 ![Select Web and SAML2.0](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/CreateApp-2.PNG)
+
+![App Settings](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/App-Settings.PNG)
+
+![General Settings](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/General-Settings.PNG)
+
+![Attribute Settings](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/Attribute-Settings.PNG)
+
+> **Note**: _View Setup Instructions to download the metadata.xml and certificate that will be use in xCP App and Method Server respectively._
+ 
+![Metadata and Certificate](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/Get-MetaData-Certificate.PNG)
+
