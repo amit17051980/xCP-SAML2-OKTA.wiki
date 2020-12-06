@@ -92,7 +92,7 @@ maxThreads="150"/>
 
 Restart the services and verify that the xCP App Server is accessible over SSL.
 
-URL : [https://xcpapp:8443/<xCP-App-Name>](https://xcpapp:8443/sample)
+URL : [https://xcpapp:8443/{xCP-App-Name}](https://xcpapp:8443/sample)
 
 
 
