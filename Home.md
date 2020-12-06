@@ -118,7 +118,7 @@ There are 2 main components within xCP stack those need to be configured for E2E
 
 ### Download and place metadata.xml in xCP App Server location
 
-Get the **metadata.xml** (review previous instructions) and save it to an appropriate place in xCP App Server. In this case I used **C:\** as it search in this location for some reason. The next step is based on some predefined locations I used earlier in this post. Please review and use accordingly.
+Get the **metadata.xml** (review previous instructions) and save it to an appropriate place in xCP App Server. In this case I used **C:** as it search in this location for some reason. The next step is based on some predefined locations I used earlier in this post. Please review and use accordingly.
 
 ### Modify xCP App 'rest-api-runtime.properties' file in xCP App Server
 
