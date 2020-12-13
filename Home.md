@@ -1,5 +1,5 @@
 # OpenText Documentum xCP SAML2 Integration with OKTA
-The instructions posted here are solely to help developers to understand the integration of Documentum xCP with any SAML IdaaS (Identity as a Service). Currently, there are limited articles on this, and it is quite challenging for new implementers. I have considered to use OKTA IdaaS provider as it is free for Developers and quite simple to learn advance features. Please refer OpenText xCP deployment guide before using this article. OpenText guides shows how to use ADFS, PingIdentity to implement SAML2, and have been used to signoff the releases.
+The instructions posted here are solely to help developers to understand the integration of Documentum xCP with any SAML IdaaS (Identity as a Service). Currently, there are limited articles on this, and it is quite challenging for new implementers. I have considered to use OKTA IdaaS provider as it is free for Developers and quite simple to learn advance features. Please refer OpenText xCP deployment guide before using this article. OpenText guides shows how to use ADFS ([Click for Some Notes](https://github.com/amit17051980/xCP-SAML2-OKTA/wiki/Appendix---AZURE-Enterprise-App)), PingIdentity to implement SAML2, and have been used to signoff the releases.
 
 ## Before you begin...
 Please note that you have satisfied below points before proceeding.
