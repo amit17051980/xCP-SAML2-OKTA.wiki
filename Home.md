@@ -226,7 +226,7 @@ responseSkew = 60
 
 Now is the time to restart all the components and give it a try.
 
-Hope this helps you understanding OKTA with the OpenText Documentum xCP, and gives you step forward to use Azure SAML registry without ADFS, and some other IdaaS like auth0.com.
+Hope this helps you understanding OKTA with the OpenText Documentum xCP, and gives you step forward to use Azure [SAML registry without ADFS](https://github.com/amit17051980/xCP-SAML2-OKTA/wiki/Appendix---AZURE-Enterprise-App), and some other IdaaS like auth0.com.
 
 > **Note**: Don't forget to assign the users in OKTA App and the Documentum. Make sure the login names are matching between OKTA and Documentum for SAMLAuthentication.war to get the valid user's login ticket.
 
