@@ -1,4 +1,7 @@
-In order to use Azure Enterprise App for xCP SAML integration follow some screenshots below.
+In order to use Azure Enterprise App for xCP SAML2.0 integration follow some screenshots below. Please refer [OpenText Documentum xCP SAML2.0 Integration with OKTA](https://github.com/amit17051980/xCP-SAML2-OKTA/wiki) for most of the steps from start, and follow below steps to register SAML2.0 App on Azure and downloading metadata/federationmetadata, certificates. Use xCP App 'rest-api-runtime.properties' file as mentioned here.
+
+### Register App on Azure AD
+Please follow the screenshots below to register SAML2.0 APP.
 
 ![](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/New-Enterprise-App.PNG)
 
@@ -15,11 +18,13 @@ In order to use Azure Enterprise App for xCP SAML integration follow some screen
 ![](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/New-Enterprise-App-CYO-SAML-INFO.PNG)
 
 
-**Notes**
+### Download Federation Metadata XML and Certificates
+Download the metadata and certificate from SAML Signing Certificate section as shown in the screenshot below.
 
-1. Get the Federation Metadata XML
-2. Get the Certificate
-3. Modify the rest-api-runtime.properties as below. Mind the path, passwords etc as per your environment.
+![SAML Signing Certificate](https://github.com/amit17051980/xCP-SAML2-OKTA/raw/main/New-Enterprise-App-CYO-SAML-INFO.PNG)
+
+### Modify the rest-api-runtime.properties
+Please mind the path, passwords etc as per your environment.
 
 ```
 #
