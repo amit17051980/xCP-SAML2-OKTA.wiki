@@ -128,7 +128,7 @@ Restart the services and verify that the xCP App Server is accessible over SSL.
 
 URL : [https://xcpapp:8443/{xCP-App-Name}](https://xcpapp:8443/sample)
 
-## Register xCP App on OKTA IdaaS
+## 2. Register xCP App on OKTA IdaaS
 
 Follow the screenshots under OKTA Admin --> Applications
 
@@ -146,15 +146,15 @@ Follow the screenshots under OKTA Admin --> Applications
  
 ![Metadata and Certificate](https://github.com/amit17051980/xCP-SAML2-OKTA/blob/main/Get-MetaData-Certificate.PNG)
 
-## Configure xCP App and Method Server for SAML2 AuthN/AuthZ and Documentum Login Session
+## 3. Configure xCP App and Method Server for SAML2 AuthN/AuthZ and Documentum Login Session
 
 There are 2 main components within xCP stack those need to be configured for E2E SAML based login session. Please follow the steps in sequence and restart full stack if there are any issues.
 
-### Download and place metadata.xml in xCP App Server location
+### 3.a Download and place metadata.xml in xCP App Server location
 
 Get the **metadata.xml** (review previous instructions) and save it to an appropriate place in xCP App Server. In this case I used **C:** as it search in this location for some reason. The next step is based on some predefined locations I used earlier in this post. Please review and use accordingly.
 
-### Modify xCP App 'rest-api-runtime.properties' file in xCP App Server
+### 3.b Modify xCP App 'rest-api-runtime.properties' file in xCP App Server
 
 _Here is the sample file for you to use. Mind that the trailing spaces are causing mystery and you might give-up very soon. So triple make sure that the file is having no trailing spaces._
 
@@ -209,11 +209,11 @@ xcp.signon.ticket.timeout=480
 #xcp.signon.logout.url=https://dev-354610.oktapreview.com/login/login.htm
 ```
 
-### Download and place saml.crt in Java Method Server
+### 3.c Download and place saml.crt in Java Method Server
 
 Get the **saml.crt** (review previous instructions) and save it to an appropriate place in **dmadmin** user's area. In this case I used **/home/dmadmin/certs/**. I created file **saml.crt** (.cert is not recognised) in this folder. The next step is based on some predefined locations I used earlier in this post. Please review and use accordingly.
 
-### Modify 'saml.properties' file in Java Method Server
+### 3.d Modify 'saml.properties' file in Java Method Server
 
 _Here is the sample file for you to use. Mind that the trailing spaces are causing mystery and you might give-up very soon. So triple make sure that the file is having no trailing spaces._
 
