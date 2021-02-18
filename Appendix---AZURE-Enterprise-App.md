@@ -73,5 +73,6 @@ rest.security.saml2.idp.metadata.files=/usr/local/tomcat/conf/metadata.xml
 rest.security.client.saml2.timeout=300
 #specify the documnetum ticket timeout , our recommendation is to set the value twice as the http session timeout for the xCP application and provide value is in minutes
 xcp.signon.ticket.timeout=480
+xcp.signon.saml.assertion.maxage=30600
 xcp.signon.logout.url=https://login.microsoftonline.com/common/wsfederation?wa=wsignout1.0
 ```
