@@ -116,7 +116,7 @@ sslProtocol="TLS"
 keystorePass="changeit"
 keystoreFile="C:\apache-tomcat-8.5.60\conf\xcpapp.keystore"
 #LINUX
-#keystoreFile=/usr/local/tomcat/conf/xcpapp.keystore
+#keystoreFile="/usr/local/tomcat/conf/xcpapp.keystore"
 clientAuth="want"
 secure="true"
 scheme="https"
