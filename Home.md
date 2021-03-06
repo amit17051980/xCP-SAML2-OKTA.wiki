@@ -5,7 +5,7 @@ The instructions posted here are solely to help developers to understand the int
 Please note that you have satisfied below points before proceeding.
 
 * I have Documentum xCP 16.4 Patched stack up and running. 
-  Please refer [Setup OpenText Documentum xCP 16.4.0](https://github.com/amit17051980/DCTM-xCP-16.4.0/wiki) for more details.
+  Please refer [Setup OpenText Documentum xCP 16.4.0](https://github.com/amit17051980/DCTM-xCP-16.4.0/wiki).
 * I have OKTA account to register SAML2 app
 * I have test OKTA, Documentum users where OKTA's login_name corresponds to Documentum's user_login_name
 * I have open firewall where communications between xCP App server and OKTA app is open
