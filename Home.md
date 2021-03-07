@@ -70,7 +70,7 @@ keytool -export \
 > **Note**: Place **xcpapp.keystore** and **xcpapp.cer** in _**C:\apache-tomcat-8.5.60\conf**_
 
 
-### 1.b Import '_xcpapp.cer_' certificate to xCP App Server's java truststore
+### (OPTIONAL 🥇) 1.b Import '_xcpapp.cer_' certificate to xCP App Server's java truststore
 
 _**Command Prompt**_
 ```
@@ -91,7 +91,7 @@ keytool -import -trustcacerts \
 -file xcpapp.cer -storepass changeit
 ```
 
-### 1.c (NOT REQUIRED if Client=App Server) Import '_xcpapp.cer_' certificate to Client's (Browser) java truststore
+### (OPTIONAL 🥇) 1.c Import '_xcpapp.cer_' certificate to Client's (Browser) java truststore
 
 _**Command Prompt**_
 ```
